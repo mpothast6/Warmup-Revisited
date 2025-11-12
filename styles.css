@@ -1,0 +1,13 @@
+html{font-size: 1em;}
+
+.wrapper{max-width: 600px;
+margin: 0 auto;}
+.heading{font-size: 3rem;
+line-height: 0.7; 
+word-spacing:30px ;
+letter-spacing: 2px;
+}
+
+.help-text{ font-size: 1.5rem;
+}   
+.copy{font-size: 1rem;}
